@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Traffic Simulation</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🚗 AI-Driven Autonomous Vehicle Traffic Simulation</h1>
+  <div class="controls">
+    <label>Number of Vehicles:
+      <input type="number" id="numVehicles" value="20" min="5" max="50">
+    </label>
+    <label>Speed Factor:
+      <input type="range" id="speedFactor" min="1" max="5" value="2">
+    </label>
+    <button onclick="initSimulation()">Start Simulation</button>
+  </div>
+  <canvas id="road" width="1000" height="400"></canvas>
+
+  <script src="scripts.js"></script>
+</body>
+</html>

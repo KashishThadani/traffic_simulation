@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1a1a1a;
+    color: #f5f5f5;
+    text-align: center;
+  }
+  canvas {
+    background: #2c2c2c;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #555;
+    border-radius: 10px;
+  }
+  .controls {
+    margin: 15px;
+  }
+  .controls input {
+    margin: 5px;
+    padding: 5px;
+  }
+  h1 {
+    margin-top: 10px;
+    font-size: 24px;
+  }
+  
